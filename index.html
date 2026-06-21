@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio Website Design</title>
+    <link rel="stylesheet" href="style.css" />
+    <!---Font Awsome cdn font icon CSS--->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    />
+  </head>
+  <body>
+    <div class="hero-header">
+      <div class="wrapper">
+        <header>
+          <div class="logo">
+            <i class="fa-solid fa-w"></i>
+            <div class="logo-text">Walid KADDICHE</div>
+          </div>
+          <nav>
+            <div class="togglebtn">
+              <span></span>
+              <span></span>
+              <span></span>
+            </div>
+            <ul class="navlinks">
+              <li><a href="#">Home</a></li>
+              <li><a href="#">Portfolio</a></li>
+              <li><a href="#">Resume</a></li>
+              <li><a href="#">Blog</a></li>
+              <li><a href="#">Contact</a></li>
+            </ul>
+          </nav>
+        </header>
+        <div class="container">
+          <div class="hero-pic">
+            <img src="img/profilPic.jpeg" alt="profile pic" />
+          </div>
+          <div class="hero-text">
+            <h5>Hi I'm <span class="input">Full Stack Developer</span></h5>
+            <h1>Walid KADDICHE</h1>
+            <p>
+              I am a passionate full stack developer with experience in building
+              modern web applications. I'm a web designer and developer with a
+              passion for creating beautiful and functional websites. I have a
+              strong background in HTML, CSS, JavaScript, and various web
+              development frameworks. I enjoy working on projects that challenge
+              me to think creatively and push the boundaries of web design.
+            </p>
+
+            <div class="btn-group">
+              <a href="#" class="btn active">Download CV</a>
+              <a href="#" class="btn">Contact</a>
+            </div>
+
+            <div class="social">
+              <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+              <a href="#"><i class="fa-brands fa-instagram"></i></a>
+              <a href="#"><i class="fa-brands fa-twitter"></i></a>
+              <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+              <a href="#"><i class="fa-brands fa-github"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!---Typed JS for typing text effect-->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/typed.js/2.0.10/typed.js"></script>
+
+    <script>
+      /* creating button click show hide navbar */
+      var togglebtn = document.querySelector(".togglebtn");
+      var nav = document.querySelector(".navlinks");
+      var links = document.querySelectorAll(".navlinks li");
+
+      togglebtn.addEventListener("click", function () {
+        this.classList.toggle("click");
+        nav.classList.toggle("open");
+      });
+
+      var typed = new Typed("input", {
+        strings: [
+          "Full Stack Developer",
+          "Web Designer",
+          "UI/UX Designer",
+          "Backend Developer",
+          "Frontend Developer",
+        ],
+        typeSpeed: 70,
+        backSpeed: 55,
+        loop: true,
+        attr: "placeholder", // types into the placeholder attribute instead
+      });
+
+      // var typed = new Typed("input", {
+      //   strings: [
+      //     "Full Stack Developer",
+      //     "Web Designer",
+      //     "UI/UX Designer",
+      //     "Backend Developer",
+      //     "Frontend Developer",
+      //   ],
+      //   typeSpeed: 70,
+      //   backSpeed: 55,
+      //   loop: true,
+      // });
+    </script>
+  </body>
+</html>
